@@ -19,7 +19,5 @@ The aim of this part is to define the functions that are present in all the EUCI
 ## 5. Specific functions
 The aim of this part is to compare the function of EUCI metagenomes to all the samples coming from different environments using an enrichment analysis (deseq2) on the KEGG annotation.
 
-## 6. Evidence for streamlining
-
-## 7. Cold adaptation genes
+## 6. Cold adaptation genes
 The aim of this part is to retrieve CDS of cold adaptation genes (Barria et al. 2013) in the metagenomes and test for signs of positive selection on the sequences coming from EUCIs.
