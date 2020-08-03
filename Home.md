@@ -1,4 +1,4 @@
-# The microbiome of Ecosystems under cryospheric influence
+# The microbiome of ecosystems under cryospheric influence
 Three datasets:
 - Amplicon: Primer Pair 1 (Klindworth et al. 2013)
 - Amplicon: Primer Pair 2 (Caporaso et al. 2012)
