@@ -4,6 +4,13 @@ Three datasets:
 - Amplicon: Primer Pair 2 (Caporaso et al. 2012)
 - Metagenomes dataset (Milanese et al. 2019)
 
+Amplicon datasets pipeline
+- Trimmomatic: trimmed reads in sliding window (4bp) at the first occurrence of a mean quality below 15
+- DADA2: qiime2 plugin, default parameters
+
+Metagenomes pipeline
+- IMP pipeline
+
 ## 1. Core taxonomies
 The aim of this part is to describe the core taxonomies of the EUCI microbiome doing prevalence analyses comparing the two amplicon datasets.
 
