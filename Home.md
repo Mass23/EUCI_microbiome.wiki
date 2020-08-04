@@ -22,6 +22,3 @@ The aim  of this part is to compare the different ecosystems of EUCI: glaciers, 
 
 ## 4. KEGG enrichment analysis
 The aim of this part is to compare the function of EUCI metagenomes to all the samples coming from different environments using an enrichment analysis (deseq2) on the KEGG annotation.
-
-## 5. Cold adaptation genes
-The aim of this part is to retrieve CDS of cold adaptation genes (Barria et al. 2013) in the metagenomes and test for signs of positive selection on the sequences coming from EUCIs.
