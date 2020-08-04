@@ -12,7 +12,7 @@ Metagenomes pipeline
 - IMP pipeline
 
 ## 1. Core taxonomic features
-The aim of this part is to describe the core taxonomies of the EUCI microbiome doing prevalence analyses comparing the two amplicon datasets. 
+The aim of this part is to describe the core taxonomies of the EUCI microbiome doing prevalence analyses.
 
 ## 2. Specific taxonomic features
 The aim of this part is to compare EUCI communities to a wide range of environmental samples in the dataset using differential abundance.
