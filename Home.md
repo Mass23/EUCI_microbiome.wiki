@@ -20,11 +20,8 @@ The aim of this part is to compare EUCI communities to a wide range of environme
 ## 3. Ecosystem comparison
 The aim  of this part is to compare the different ecosystems of EUCI: glaciers, freshwater, marine using differential abundance.
 
-## 4. Core functions
-The aim of this part is to define the functions that are present in all the EUCI metagenomes.
-
-## 5. Specific functions
+## 4. KEGG enrichment analysis
 The aim of this part is to compare the function of EUCI metagenomes to all the samples coming from different environments using an enrichment analysis (deseq2) on the KEGG annotation.
 
-## 6. Cold adaptation genes
+## 5. Cold adaptation genes
 The aim of this part is to retrieve CDS of cold adaptation genes (Barria et al. 2013) in the metagenomes and test for signs of positive selection on the sequences coming from EUCIs.
