@@ -21,6 +21,7 @@ The aim of this part is to describe the core taxonomies of the EUCI microbiome d
 - Ice ecosystem (cryoconites, glacier ice, etc.)
 - Glacier-fed freshwater ecosystem
 - Glacier-fed marine ecosystem
+
 **Non-EUCI**
 - Soil
 - Marine
