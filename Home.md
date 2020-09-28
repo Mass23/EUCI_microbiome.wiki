@@ -11,14 +11,32 @@ Amplicon datasets pipeline
 Metagenomes pipeline
 - IMP pipeline
 
-## 1. Core taxonomic features
+# 1. Datasets
 The aim of this part is to describe the core taxonomies of the EUCI microbiome doing prevalence analyses.
 
-## 2. Specific taxonomic features
-The aim of this part is to compare EUCI communities to a wide range of environmental samples in the dataset using differential abundance.
+## 1.1 Metadata
+### 1.1.1 Ecosystems
+**EUCI**
+- Snow ecosystem
+- Ice ecosystem (cryoconites, glacier ice, etc.)
+- Glacier-fed freshwater ecosystem
+- Glacier-fed marine ecosystem
+**Non-EUCI**
+- Soil
+- Marine
+- Freshwater
 
-## 3. Ecosystem comparison
-The aim  of this part is to compare the different ecosystems of EUCI: glaciers, freshwater, marine using differential abundance.
+# 2. Analyses
 
-## 4. KEGG enrichment analysis
-The aim of this part is to compare the function of EUCI metagenomes to all the samples coming from different environments using an enrichment analysis (deseq2) on the KEGG annotation.
+## 2.1 Specific features
+### 2.1.1 Random forest
+### 2.1.2 Differential abundance
+### 2.1.3 Comparison with Prevalence
+
+## 2.2 Core features
+### 2.2.1 Core microbiome definition
+### 2.2.2 Phylogenetic analysis: microdiversity
+
+## 2.3 KEGG enrichment analysis
+
+## 2.4 Ecosystems comparison
