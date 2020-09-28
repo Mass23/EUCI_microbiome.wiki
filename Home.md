@@ -26,7 +26,7 @@ The aim of this part is to describe the core taxonomies of the EUCI microbiome d
 **Non-EUCI**
 - Soil (soils, rocks, microbial mats, etc.)
 - Marine (sediments, waters, etc.)
-- Freshwater (rivers, streams, wetlands, hot springs, etc.)
+- Freshwater (rivers, streams, wetlands, etc.)
 
 # 2. Analyses
 
